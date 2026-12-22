@@ -236,5 +236,13 @@ main{height:100dvh;box-sizing:border-box;padding-top:2.2dvh;overflow:hidden}
 </g>
 </svg>
 </a>
+<!-- clickable objects trial, reversible -->
+<style>.tree-over-path,.hash-page-small,.lp-divinity,.lp-corpse{pointer-events:auto!important;cursor:pointer}</style>
+<script>
+document.querySelector('.tree-over-path')?.addEventListener('click',()=>location.href='hasbeen.html');
+document.querySelector('.hash-page-small')?.addEventListener('click',()=>location.href='1033.html');
+document.querySelectorAll('.lp-divinity').forEach(e=>e.addEventListener('click',()=>location.href='arhiv.html'));
+document.querySelector('.lp-corpse')?.addEventListener('click',()=>location.href='hasbeen-video.html');
+</script>
 </body>
 </html>
