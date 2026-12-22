@@ -9,7 +9,7 @@
 <script>
 (function(){var imgs=document.querySelectorAll('img'),main=imgs[0],w=document.getElementById('wait'),c=document.getElementById('cnt');
 function tick(){var n=new Date(),m=n.getHours()*60+n.getMinutes(),open=m>=633&&m<931;
-main.style.display=open?'':'none';w.style.display=open?'none':'block';document.body.style.background=open?'#f7f6f2':'#fff';
+main.style.display=open?'':'none';document.querySelectorAll('body>p').forEach(e=>e.style.display=open?'':'none');w.style.display=open?'none':'block';document.body.style.background=open?'#f7f6f2':'#fff';
 if(!open){var t=new Date(n);t.setHours(10,33,0,0);if(n>t)t.setDate(t.getDate()+1);var d=Math.floor((t-n)/1000);
 var hh=Math.floor(d/3600),mm=Math.floor(d%3600/60),ss=d%60;
 c.innerHTML='<b>'+String(hh).padStart(2,'0')+'</b> Часа, <b>'+String(mm).padStart(2,'0')+'</b> Минути, <b>'+String(ss).padStart(2,'0')+'</b> Секунди.';}}
