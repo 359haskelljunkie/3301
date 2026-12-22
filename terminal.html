@@ -3706,7 +3706,7 @@ const CICADA_ASCII=`     .. ,?;;?  ,?;;??,,,;;??;?,. .            .??.,??;??;;?,
                                                 ,   . .                      . ,, ,,    ....`;
 print(CICADA_ASCII,'cicada');
 const WELCOME_LINES=['Welcome.|bright','LP Research Terminal · first connection|dim','CONNECTING TO ARCHIVE...|bright','ATDT 3301|dim','Свързване с архива... изчакай линията.','Напиши дума в търсачката.','Терминалът връща най-много пет записа, дори когато намерените са повече.','Напиши дума от отворен запис и търсенето продължава от нея.','Факт, хипотеза и мит са разделени. Митът не се представя за доказателство.','Пробвай: hasbeen · haskelljunkie · m.s. · outguess|dim','Носител намерен. Архивът се отваря.|dim','155 записа чакат от другата страна на линията.|dim','Този терминал е вашият помощник и инструмент, не главният пъзел.','За по-удобно можете да го свалите и на компютъра си: напишете download.','команди: дума = търсене · 1-5 / id = отвори · poster · help · quit|dim'];
-const WELCOME_AT=[0,900,1800,2700,4200,7000,9000,11000,13000,15000,18500,20500,22500];
+const WELCOME_AT=[0,900,1800,2700,4200,7000,9000,11000,13000,15000,18500,20500,22500,24500,26500];
 let welcomeStarted=false,welcomeNext=0,welcomeTimers=[];
 function printWelcome(i){const[t,c]=WELCOME_LINES[i].split('|');print(t,c||'')}
 function startWelcome(){if(welcomeStarted)return;welcomeStarted=true;WELCOME_LINES.forEach((_,i)=>{welcomeTimers.push(setTimeout(()=>{if(i>=welcomeNext){welcomeNext=i+1;printWelcome(i)}},WELCOME_AT[i]))})}
