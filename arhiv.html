@@ -1591,6 +1591,43 @@
     .screen { height:min(79dvh,680px); min-height:400px; }
   }
 
+
+  /* Mobile-only layout: search first, records below, large touch targets. */
+  @media (max-width:700px) {
+    html,body{height:auto;min-height:100dvh;overflow-x:hidden;overflow-y:auto}
+    body{padding:0;font-size:16px;line-height:1.55}
+    .office,.stand,.desk-shadow,.controls{display:none!important}
+    .room{width:100%;margin:0}
+    .monitor{max-height:none;padding:0;border:0;border-radius:0;box-shadow:none}
+    .screen{height:100dvh;min-height:100dvh;border:0;border-radius:0}
+    .screen::before,.screen::after,.glass{display:none}
+    .desktop-icons{display:none!important}
+    main{height:calc(100dvh - 52px);margin:0;border:0;box-shadow:none}
+    .windowbar{padding:10px 12px;font-size:15px}
+    .winbtns button{min-width:44px;min-height:44px}
+    .toolbar{gap:8px;padding:8px 10px;font-size:14px;overflow-x:auto;flex-wrap:nowrap}
+    .toolbar button{min-height:44px;padding:8px 14px;flex:0 0 auto}
+    .content{padding:14px 12px 28px;font-size:16px;-webkit-overflow-scrolling:touch}
+    .science-intro,.case-intro{font-size:16px}
+    .searchrow{position:sticky;top:0;z-index:20;margin:12px -4px 8px;padding:8px}
+    #q{min-height:52px;font-size:17px;padding:10px 12px}
+    #clear{min-width:52px;min-height:52px;font-size:18px}
+    .words{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+    .words button,.relwords button{min-height:48px;padding:10px 14px;font-size:16px}
+    #count{font-size:16px}
+    .cols{grid-template-columns:1fr;gap:14px}
+    #results{gap:10px}
+    #results button{min-height:60px;padding:14px 14px 14px 66px;font-size:16px;line-height:1.45}
+    #results .rmeta{font-size:15px}
+    #pane{padding:16px 14px;font-size:16px;line-height:1.6;min-height:0}
+    #pane h2{font-size:19px}
+    .statusbar{font-size:13px;padding:8px 10px}
+    .taskbar{height:52px;overflow-x:auto;overflow-y:hidden}
+    .taskbar button{min-height:44px;flex:0 0 auto}
+    .database-window{left:8px!important;right:8px!important;width:auto!important;max-height:calc(100dvh - 70px)}
+    .boot-overlay{padding:10px}
+    .boot-actions button{min-height:48px;padding:10px 16px}
+  }
 </style>
 </head>
 <body>
